@@ -1,0 +1,41 @@
+{
+  "label": "EXPLORATORY \u2014 NOT PRE-REGISTERED",
+  "candidate_set": {
+    "stage4_definition": "snapshot_price in [0.92,0.98), volume_num <= 4570",
+    "volume_cutoff_source": "Stage 4 exploratory analysis \u2014 not pre-registered",
+    "total_candidates_in_analysis_dataset": 772,
+    "usable_in_archive_coverage": 202,
+    "out_of_archive_coverage": 570,
+    "no_orderbook_data": 1,
+    "final_backtest_n": 201
+  },
+  "spread_distribution": {
+    "ask_premium_mean": 0.026326,
+    "ask_premium_median": 0.025,
+    "ask_premium_p90": 0.05,
+    "ask_premium_max": 0.078,
+    "bid_ask_spread_mean": 0.080423,
+    "bid_ask_spread_median": 0.04
+  },
+  "edge_comparison": {
+    "gross_edge_print": 0.034076,
+    "gross_edge_ask": 0.008333,
+    "avg_fee_rate": 0.03796,
+    "fee": 0.000883,
+    "net_edge": 0.00745,
+    "win_rate": 0.985075,
+    "win_rate_ci_low": 0.957044,
+    "win_rate_ci_high": 0.994911,
+    "volume_weighted_mean_print": 0.950998,
+    "volume_weighted_mean_ask": 0.976741
+  },
+  "liquidity_check": {
+    "n_markets_with_book_events": 66,
+    "depth_1c_min": 0.25,
+    "depth_1c_p25": 104.52,
+    "depth_1c_median": 261.44,
+    "depth_1c_p75": 461.32,
+    "depth_1c_max": 20106.68
+  },
+  "verdict": "EDGE MARGINAL"
+}

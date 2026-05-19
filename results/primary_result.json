@@ -1,0 +1,21 @@
+{
+  "verdict": "STATISTICALLY SIGNIFICANT NOT ECONOMICALLY VIABLE",
+  "verdict_reason": "Pooled test is significant but implied edge is wiped out by fees.",
+  "n_primary_pooled": 1444,
+  "k_primary_pooled": 1363,
+  "p_bar_volume_weighted": 0.92690876,
+  "obs_win_rate_pooled": 0.94390582,
+  "gross_edge": 0.01699706,
+  "fee_haircut": 0.01887812,
+  "implied_edge_after_fees": -0.01188106,
+  "p_value_one_sided_greater": 0.0060317659,
+  "alpha": 0.01,
+  "statistically_significant": true,
+  "economically_significant": false,
+  "n_floor_met": true,
+  "taker_fee_rate": 0.02,
+  "slippage": 0.01,
+  "pooled_yes_rate_unweighted": 0.94390582,
+  "analysis_dataset_n_total": 24511,
+  "buckets_below_n_floor": []
+}

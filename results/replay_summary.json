@@ -1,0 +1,77 @@
+{
+  "label": "EXPLORATORY \u2014 EVENT-DRIVEN REPLAY \u2014 NOT FORWARD PAPER TRADING",
+  "n_candidate_markets": 202,
+  "archive_coverage_window": "2026-04-13T19 UTC onward",
+  "candidate_closedtime_range": [
+    "2026-04-21T01:53 UTC",
+    "2026-05-10T01:05 UTC"
+  ],
+  "results_by_strategy": [
+    {
+      "strategy": "print_price",
+      "n_attempted": 202,
+      "n_filled": 91,
+      "fill_rate": 0.450495,
+      "median_time_to_fill_hours": 34.90553,
+      "mean_entry_cost": 0.951038,
+      "win_rate_among_filled": 0.967033,
+      "mean_gross_pnl_per_share": 0.015995,
+      "mean_fee_per_share": 0.001841,
+      "mean_net_pnl_per_share": 0.014154,
+      "expected_value_per_attempt": 0.006376
+    },
+    {
+      "strategy": "print_plus_0.5c",
+      "n_attempted": 202,
+      "n_filled": 116,
+      "fill_rate": 0.574257,
+      "median_time_to_fill_hours": 15.726053,
+      "mean_entry_cost": 0.955875,
+      "win_rate_among_filled": 0.974138,
+      "mean_gross_pnl_per_share": 0.018263,
+      "mean_fee_per_share": 0.001636,
+      "mean_net_pnl_per_share": 0.016627,
+      "expected_value_per_attempt": 0.009548
+    },
+    {
+      "strategy": "print_plus_1c",
+      "n_attempted": 202,
+      "n_filled": 135,
+      "fill_rate": 0.668317,
+      "median_time_to_fill_hours": 2.980341,
+      "mean_entry_cost": 0.961578,
+      "win_rate_among_filled": 0.977778,
+      "mean_gross_pnl_per_share": 0.0162,
+      "mean_fee_per_share": 0.001429,
+      "mean_net_pnl_per_share": 0.014771,
+      "expected_value_per_attempt": 0.009872
+    },
+    {
+      "strategy": "print_plus_2c",
+      "n_attempted": 202,
+      "n_filled": 166,
+      "fill_rate": 0.821782,
+      "median_time_to_fill_hours": 0.055035,
+      "mean_entry_cost": 0.972735,
+      "win_rate_among_filled": 0.981928,
+      "mean_gross_pnl_per_share": 0.009193,
+      "mean_fee_per_share": 0.000999,
+      "mean_net_pnl_per_share": 0.008194,
+      "expected_value_per_attempt": 0.006733
+    },
+    {
+      "strategy": "best_ask",
+      "n_attempted": 201,
+      "n_filled": 201,
+      "fill_rate": 1.0,
+      "median_time_to_fill_hours": 0.008911,
+      "mean_entry_cost": 0.977498,
+      "win_rate_among_filled": 0.985075,
+      "mean_gross_pnl_per_share": 0.007577,
+      "mean_fee_per_share": 0.000842,
+      "mean_net_pnl_per_share": 0.006736,
+      "expected_value_per_attempt": 0.006736
+    }
+  ],
+  "verdict": "MAKER EDGE MARGINAL"
+}
